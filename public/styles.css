@@ -128,9 +128,13 @@ nav a:hover { color: var(--text); }
   .hero-badge { width: 380px; }
   .lede { margin-left: 0; }
   .cta { justify-content: flex-start; }
-  .pillars { grid-template-columns: repeat(3, 1fr); gap: 40px; }
+  .pillars { grid-template-columns: repeat(2, 1fr); gap: 40px; }
   .pillars li, .pillars li:last-child { border-bottom: 0; padding: 32px 0 0; }
   .contact-inner { grid-template-columns: 1fr auto; }
   .footer-inner { grid-template-columns: auto 1fr; gap: 24px; align-items: baseline; }
   .footer-inner .small { text-align: right; }
+}
+
+@media (max-width: 599px) {
+  nav a[href="#what-we-do"] { display: none; }
 }
