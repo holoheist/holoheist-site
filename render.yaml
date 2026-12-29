@@ -4,7 +4,7 @@ services:
     name: holoheist-site
     runtime: static
     buildCommand: echo "No build step"
-    staticPublishPath: .
+    staticPublishPath: ./public
     pullRequestPreviewsEnabled: false
     domains:
       - holoheist.shop
